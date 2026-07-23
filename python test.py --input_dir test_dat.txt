@@ -1,0 +1,1 @@
+python test.py --input_dir test_dataset --weight_dir weight/Epoch99.pth --test_dir test_output
